@@ -39,19 +39,17 @@ let playerList = [
   },
 ];
 
-//Q4 配列 × オブジェクト
-
 console.log(playerList[1].favorites[1]);
 
 //Q5 四則演算
 
 console.log((playerList[0].age + playerList[1].age + playerList[2].age) / 3);
 
+//Q6 関数
+
 function sayHello() {
   console.log("Hello");
 }
-
-//Q6 関数
 
 sayHello();
 
@@ -62,10 +60,10 @@ sayWorld();
 
 //Q7 メソッド
 
-user.birthday = '2000-09-27',
-  user.sayHello = function () {
-    console.log('Hello！');
-  }
+user.birthday = '2000-09-27';
+user.sayHello = function () {
+  console.log('Hello！');
+}
 user.sayHello();
 
 //Q8 引数
@@ -97,7 +95,7 @@ function remainder(x, y) {
   return x % y;
 }
 
-console.log('5を3で割ったあまりは' + remainder(5, 3) + 'です。');
+console.log('5 を 3 で割ったあまりは' + remainder(5, 3) + 'です。');
 
 //Q10 スコープ
 
